@@ -26,3 +26,7 @@ cargo run
 - Templates live in `templates/` and are rendered with Askama. The preview route clamps incoming values to supported ranges before generating CSS strings for both color models.
 - Visualization slices and the point cloud are generated server-side so HTMX swaps can remain HTML-only. A tiny canvas helper animates the pseudo-3D projection.
 - Format with `cargo fmt` and validate with `cargo check` before committing changes.
+
+## License
+
+The original code and instructions are under the [MIT License](LICENSE). Third-party libraries retain their own licenses.
